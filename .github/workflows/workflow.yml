@@ -3,7 +3,7 @@ name: Liveboat feed build
 on:
   workflow_dispatch:
   schedule:
-    - cron: "@daily"
+    - cron: "0 0 * * *"
   push:
       tags:
         - 'build*'
