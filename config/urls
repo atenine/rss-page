@@ -3,7 +3,7 @@
 "query:Youtube:tags # \"yt\""
 "query:Tech:tags # \"tech\" and age < 7 and unread = \"yes\""
 "query:Linguistics:tags # \"ling\""
-"query:Miscellaneous:tags" # \"misc\""
+"query:Miscellaneous:tags # \"misc\""
 
 https://www.pbs.org/newshour/feeds/rss/headlines "~PBS Headlines" news
 https://www.pbs.org/newshour/feeds/rss/politics "~PBS News" news
