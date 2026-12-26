@@ -25,8 +25,8 @@
     <link rel="stylesheet" href="./assets/index.css?tv={{template_version}}">
     <style>
         :root {
-            {{#if template_settings.text-color}}
-            --color-text: {{template_settings.text-color}} !important;
+            {{#if template_settings.primary-color}}
+            --color-text: {{template_settings.primary-color}} !important;
             {{/if}}
             {{#if template_settings.highlight-color}}
             --color-highlight: {{template_settings.highlight-color}} !important;
@@ -34,11 +34,11 @@
             {{#if template_settings.accent-color}}
             --color-accent: {{template_settings.accent-color}} !important;
             {{/if}}
-            {{#if template_settings.background-color}}
-            --color-background: {{template_settings.background-color}} !important;
+            {{#if template_settings.primary-bg-color}}
+            --color-background: {{template_settings.primary-bg-color}} !important;
             {{/if}}
-            {{#if template_settings.custom-color}}
-            --color-custom: {{template_settings.custom-color}} !important;
+            {{#if template_settings.accent-color}}
+            --color-custom: {{template_settings.accent-color}} !important;
             {{/if}}
         }
     </style>
