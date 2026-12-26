@@ -12,9 +12,10 @@ https://feeds.megaphone.fm/KQINC4698044094 "~KQED BayCurious" news
 https://www.rogerebert.com/feed "~Roger Ebert" arts
 https://feeds.npr.org/1039/rss.xml "~NPR Music" arts
 https://feeds.npr.org/1032/rss.xml "~NPR Books" arts
-https://feeds.npr.org/2025/rss.xml "~NPR Video Games" arts
+https://feeds.npr.org/2025/rss.xml "~NPR Video Games" arts tech
 
 https://xkcd.com/rss.xml "~xkcd" misc
 https://www.youtube.com/feeds/videos.xml?channel_id=UCGaVdbSav8xWuFWTadK6loA "~vlogbrothers" misc
 
-https://linguistlist.org/rss/ "~linguistlist" ling
+https://linguistlist.org/issues/rss/media "~linguistlist media" ling
+https://linguistlist.org/issues/rss/software "~linguistlist software" ling tech
