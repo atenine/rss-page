@@ -1,12 +1,10 @@
-"query:News:tags # \"news\" and age < 7 and unread = \"yes\""
 "query:Arts:tags # \"arts\" and unread = \"yes\""
 "query:Youtube:tags # \"yt\""
 "query:Tech:tags # \"tech\" and age < 7 and unread = \"yes\""
 "query:Linguistics:tags # \"ling\""
 "query:Miscellaneous:tags # \"misc\""
+"query:News:tags # \"news\" and age < 7 and unread = \"yes\""
 
-https://www.pbs.org/newshour/feeds/rss/headlines "~PBS Headlines" news
-https://www.pbs.org/newshour/feeds/rss/politics "~PBS News" news
 https://feeds.megaphone.fm/KQINC4698044094 "~KQED BayCurious" news
 
 https://www.rogerebert.com/feed "~Roger Ebert" arts
