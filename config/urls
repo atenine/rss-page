@@ -17,3 +17,5 @@ https://www.youtube.com/feeds/videos.xml?channel_id=UCGaVdbSav8xWuFWTadK6loA "~v
 
 https://linguistlist.org/issues/rss/media "~linguistlist media" ling
 https://linguistlist.org/issues/rss/software "~linguistlist software" ling tech
+
+https://lobste.rs/rss "~lobsters" tech
